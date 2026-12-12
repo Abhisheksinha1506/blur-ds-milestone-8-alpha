@@ -4,7 +4,7 @@
 
 Top-down combat racer with eight power-ups. Feature-complete build: 21 events, 17 circuits and 12 cars.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://pocket-powerup-racer-8.vercel.app
 
