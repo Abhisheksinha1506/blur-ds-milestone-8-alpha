@@ -1,5 +1,7 @@
 # Blur DS — Milestone 8 (Alpha)
 
+![Concept art: A blue racer flies over the crest of a San Francisco hill with a great red bridge behind.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Blur DS**, the Nintendo DS
 vehicular-combat kart racer developed by Firebrand Games for
 Bizarre Creations and published by Activision around 2010.
