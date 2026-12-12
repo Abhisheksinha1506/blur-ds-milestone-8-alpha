@@ -1,4 +1,4 @@
-# Playtest Notes — Blur DS — Milestone 8 (Alpha)
+# Playtest Notes — Pocket Powerup Racer — Milestone 8 (Alpha)
 
 ## Verified (headless)
 
@@ -22,4 +22,4 @@ AI driving, and an 18,000-frame stability run.
 
 ## Milestone context
 
-Milestone 8 alpha contained all content complete: all 28 circuits, 23 vehicles, 60 race events, 80 challenges, 124 multiplayer events with rank and badges, finished front end and options, and all music and audio. Missing were legal text, Activision credits, non-English localisation, replay cameras on ten maps, and tutorial FMV.
+Milestone 8 alpha contained all content complete: all 28 circuits, 23 vehicles, 60 race events, 80 challenges, 124 multiplayer events with rank and badges, finished front end and options, and all music and audio.

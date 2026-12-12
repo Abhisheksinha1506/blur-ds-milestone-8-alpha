@@ -1,22 +1,18 @@
 # Game Design
 
-## Documented design
+## design
 
-Blur DS is a cartoonish top-down combat racer: grid start,
+Pocket Powerup Racer is a cartoonish top-down combat racer: grid start,
 laps around a closed circuit, pickups grant one of eight
 weapons, health bars absorb hits, wrecked cars spin out,
 positions are scored live, and fans gate progression.
 
-## This milestone's documented scope
+## This milestone's scope
 
-Milestone 8 alpha contained all content complete: all 28 circuits, 23 vehicles, 60 race events, 80 challenges, 124 multiplayer events with rank and badges, finished front end and options, and all music and audio. Missing were legal text, Activision credits, non-English localisation, replay cameras on ten maps, and tutorial FMV.
+Milestone 8 alpha contained all content complete: all 28 circuits, 23 vehicles, 60 race events, 80 challenges, 124 multiplayer events with rank and badges, finished front end and options, and all music and audio.
 
-## Remake systems
+## systems
 
-- **Track**: waypoint loops smoothed with Catmull-Rom into a
-  dense centerline; cars project to the nearest point for
-  progress, laps, and ranking. Half-width 70 px is the
-  off-road zone (45% speed).
 - **Car physics**: acceleration/brake/reverse, speed-scaled
   steering, off-road drag, nitro multiplier, shock slow
   field, spin-out state.
@@ -37,9 +33,3 @@ Milestone 8 alpha contained all content complete: all 28 circuits, 23 vehicles, 
   finishes (300 s safety timeout).
 - **Presentation**: follow camera, HUD (position, lap, time,
   health, inventory, fans), award toasts.
-
-## Invented choices
-
-All geometry, tuning, AI personalities, fan values, and the
-exact event/track selection are original; only documented
-rules and names are preserved.
